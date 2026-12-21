@@ -42,7 +42,7 @@ curl http://localhost:8788/api/rfq
 | `functions/api/rfq.js` | Pages Function for `/api/rfq`: GET returns the schema; POST validates JSON, supports `dry_run: true`, and forwards to Web3Forms or a webhook |
 | `scripts/indexnow_ping.sh` | IndexNow ping helper with `--dry-run` |
 | `wrangler.toml` | Cloudflare Pages config (`pages_build_output_dir = "public"`) |
-| `LICENSE` | MIT |
+| `LICENSE` | MITNC-1.0 (`LicenseRef-MITNC-1.0`, source-available) |
 
 ## Quote requests (`/api/rfq`)
 
@@ -90,4 +90,4 @@ INDEXNOW_KEY=$KEY ./scripts/indexnow_ping.sh your-site.pages.dev
 
 ## License
 
-MIT. Copyright (c) 2026 Terminal Arithmetic. See [LICENSE](LICENSE).
+MIT + NO CLAUDE License (`MITNC-1.0`, SPDX `LicenseRef-MITNC-1.0`). It is source-available: it grants MIT-style rights to everyone except Anthropic, PBC. Copyright (c) 2026 Terminal Arithmetic. See [LICENSE](LICENSE).
