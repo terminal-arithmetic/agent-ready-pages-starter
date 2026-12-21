@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Acme Compute | Workstations and small servers</title>
+  <meta name="description" content="Acme Compute builds workstations and small servers for teams that want to run their own software. See products, pricing, and request a quote.">
+  <link rel="canonical" href="https://example.pages.dev/">
+  <link rel="alternate" type="text/markdown" href="https://example.pages.dev/index.md" title="Markdown version">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Acme Compute">
+  <meta property="og:title" content="Acme Compute | Workstations and small servers">
+  <meta property="og:description" content="Workstations and small servers for teams that want to run their own software.">
+  <meta property="og:url" content="https://example.pages.dev/">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Acme Compute | Workstations and small servers">
+  <meta name="twitter:description" content="Workstations and small servers for teams that want to run their own software.">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://example.pages.dev/#org",
+      "name": "Acme Compute",
+      "url": "https://example.pages.dev/",
+      "description": "Workstations and small servers for teams that want to run their own software."
+    },
+    {
+      "@type": "Product",
+      "@id": "https://example.pages.dev/#starter",
+      "name": "Starter Workstation",
+      "description": "Single-user workstation for local development and small models.",
+      "brand": {
+        "@id": "https://example.pages.dev/#org"
+      },
+      "offers": {
+        "@type": "Offer",
+        "priceCurrency": "USD",
+        "price": "4900",
+        "priceSpecification": {
+          "@type": "PriceSpecification",
+          "priceCurrency": "USD",
+          "minPrice": "4900"
+        },
+        "availability": "https://schema.org/InStock",
+        "url": "https://example.pages.dev/#products"
+      }
+    },
+    {
+      "@type": "Product",
+      "@id": "https://example.pages.dev/#team",
+      "name": "Team Server",
+      "description": "Shared server for a small team, with setup and handover.",
+      "brand": {
+        "@id": "https://example.pages.dev/#org"
+      },
+      "offers": {
+        "@type": "Offer",
+        "priceCurrency": "USD",
+        "price": "14900",
+        "availability": "https://schema.org/InStock",
+        "url": "https://example.pages.dev/#products"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://example.pages.dev/#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "How do I request a quote?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Use the form on this page or POST JSON to /api/rfq."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Are prices final?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. Prices are non-binding estimates confirmed in a written quote."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can an AI agent request a quote for me?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Agents can read catalog.json, validate a request with dry_run, and submit it."
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+  <style>
+    :root { --bg: #0f1419; --card: #182028; --text: #e8edf2; --muted: #9fb0bf; --accent: #4cc2ff; }
+    * { box-sizing: border-box; }
+    body { margin: 0; font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; background: var(--bg); color: var(--text); line-height: 1.6; }
+    header, main, footer { max-width: 960px; margin: 0 auto; padding: 1.5rem; }
+    h1 { font-size: clamp(1.8rem, 4vw, 2.6rem); margin: 0.5rem 0; }
+    a { color: var(--accent); }
+    .lead { color: var(--muted); font-size: 1.15rem; }
+    .grid { display: grid; gap: 1rem; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); }
+    .card { background: var(--card); border-radius: 12px; padding: 1.25rem; }
+    .price { font-size: 1.4rem; font-weight: 700; }
+    form { display: grid; gap: 0.75rem; max-width: 520px; }
+    label { display: grid; gap: 0.25rem; font-size: 0.95rem; }
+    input, select, textarea, button { font: inherit; padding: 0.6rem; border-radius: 8px; border: 1px solid #2c3a47; background: #0f1419; color: var(--text); }
+    button { background: var(--accent); color: #06202e; font-weight: 700; cursor: pointer; border: 0; }
+    .hp { position: absolute; left: -9999px; }
+    code { background: #0b0f13; padding: 0.1rem 0.35rem; border-radius: 4px; }
+    footer { color: var(--muted); font-size: 0.9rem; }
+  </style>
+</head>
+<body>
+  <header>
+    <p><strong>Acme Compute</strong></p>
+    <h1>Workstations and small servers, ready for people and AI agents</h1>
+    <p class="lead">Placeholder content for the agent-ready Pages starter. Replace it with your own copy, products, and prices.</p>
+  </header>
+  <main>
+    <section id="products">
+      <h2>Products</h2>
+      <div class="grid">
+        <article class="card"><h3>Starter Workstation</h3><p class="price">From $4,900</p><p>Single-user workstation for local development and small models. 10 business days.</p></article>
+        <article class="card"><h3>Team Server</h3><p class="price">From $14,900</p><p>Shared server for a small team, with setup and handover. 15 business days.</p></article>
+        <article class="card"><h3>Custom Build</h3><p class="price">Quoted</p><p>Scoped to your requirements and priced in a written quote.</p></article>
+      </div>
+      <p>Machine-readable: <a href="/catalog.json">catalog.json</a> &middot; <a href="/pricing.md">pricing.md</a> &middot; <a href="/llms.txt">llms.txt</a></p>
+    </section>
+
+    <section id="quote">
+      <h2>Request a quote</h2>
+      <form id="rfq" novalidate>
+        <label>Name <input name="name" required minlength="2" autocomplete="name"></label>
+        <label>Email <input name="email" type="email" required autocomplete="email"></label>
+        <label>Organization <input name="organization" required minlength="2" autocomplete="organization"></label>
+        <label>Product
+          <select name="product">
+            <option value="starter">Starter Workstation</option>
+            <option value="team" selected>Team Server</option>
+            <option value="custom">Custom Build</option>
+          </select>
+        </label>
+        <label>Quantity <input name="quantity" type="number" min="1" max="100" value="1"></label>
+        <label>Support add-on
+          <select name="addon">
+            <option value="none" selected>None</option>
+            <option value="support_basic">Basic Support</option>
+            <option value="support_priority">Priority Support</option>
+          </select>
+        </label>
+        <label>Notes <textarea name="notes" rows="4" maxlength="2000"></textarea></label>
+        <label class="hp" aria-hidden="true">Website <input name="website" tabindex="-1" autocomplete="off"></label>
+        <button type="submit">Send request</button>
+        <p id="rfq-status" role="status" aria-live="polite"></p>
+      </form>
+    </section>
+
+    <section id="faq">
+      <h2>FAQ</h2>
+      <h3>How do I request a quote?</h3>
+      <p>Use the form on this page or POST JSON to <code>/api/rfq</code>.</p>
+      <h3>Are prices final?</h3>
+      <p>No. Prices are non-binding estimates confirmed in a written quote.</p>
+      <h3>Can an AI agent request a quote for me?</h3>
+      <p>Yes. Agents can read <a href="/catalog.json">catalog.json</a>, validate a request with <code>dry_run</code>, and submit it.</p>
+    </section>
+  </main>
+  <footer>
+    <p>Acme Compute &middot; <a href="/index.md">Markdown version</a> &middot; <a href="/llms-full.txt">llms-full.txt</a></p>
+  </footer>
+  <script>
+    const form = document.getElementById("rfq");
+    const status = document.getElementById("rfq-status");
+    form.addEventListener("submit", async (e) => {
+      e.preventDefault();
+      const data = Object.fromEntries(new FormData(form).entries());
+      data.quantity = Number(data.quantity || 1);
+      status.textContent = "Sending...";
+      try {
+        const res = await fetch("/api/rfq", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(data) });
+        const out = await res.json();
+        status.textContent = out.ok ? (out.message || "Request received.") : (out.errors ? out.errors.join(" ") : (out.error || "Something went wrong."));
+      } catch {
+        status.textContent = "Network error. Please try again.";
+      }
+    });
+  </script>
+</body>
+</html>

@@ -1,0 +1,13 @@
+# Allow search engines and AI answer/agent crawlers to read the public site.
+User-agent: *
+Allow: /
+
+# Machine-readable entry points for AI agents:
+#   /llms.txt        short index of the site for language models
+#   /llms-full.txt   full text of the site in one file
+#   /index.md        Markdown copy of the homepage
+#   /catalog.json    structured product/service catalog
+#   /pricing.md      pricing in Markdown
+#   /api/rfq         quote-request endpoint (GET schema, POST JSON)
+
+Sitemap: https://example.pages.dev/sitemap.xml

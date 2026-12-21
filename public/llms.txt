@@ -1,0 +1,18 @@
+# Acme Compute
+
+> Workstations and small servers for teams that want to run their own software. Placeholder content for the agent-ready Pages starter.
+
+## Machine-readable
+
+- [Catalog (JSON)](https://example.pages.dev/catalog.json): products, add-ons, prices, and the quote-request field schema
+- [Pricing (Markdown)](https://example.pages.dev/pricing.md): price tables and a curl example
+- [Quote-request endpoint](https://example.pages.dev/api/rfq): GET for the schema; POST JSON to request a quote (`dry_run: true` validates without sending)
+
+## Pages
+
+- [Homepage](https://example.pages.dev/): overview, products, and FAQ
+- [Homepage (Markdown)](https://example.pages.dev/index.md): clean Markdown copy
+
+## Optional
+
+- [Full context](https://example.pages.dev/llms-full.txt): overview, pricing, and FAQ in one file

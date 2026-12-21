@@ -1,0 +1,41 @@
+# Acme Compute — Full Context
+
+> Workstations and small servers for teams that want to run their own software. Placeholder content for the agent-ready Pages starter.
+
+## Overview
+
+Acme Compute builds and delivers workstations and small servers. Customers and their AI agents can read structured product data and request non-binding quotes.
+
+## Products
+
+- Starter Workstation (starter): from $4,900, 10 business days. Single-user workstation for local development and small models.
+- Team Server (team): from $14,900, 15 business days. Shared server for a small team, with setup and handover.
+- Custom Build (custom): quoted per project.
+
+## Add-ons
+
+- Basic Support (support_basic): $1,200 per year.
+- Priority Support (support_priority): $3,600 per year.
+
+## Requesting a quote
+
+GET https://example.pages.dev/api/rfq returns the request schema.
+
+Required fields: name, email, organization.
+Optional fields: product (starter, team, custom), quantity (1-100), addon (none, support_basic, support_priority), notes (max 2000 characters), dry_run (true validates and estimates without sending).
+
+## FAQ
+
+How do I request a quote? Use the form on the homepage or POST JSON to /api/rfq.
+
+Are prices final? No. Prices are non-binding estimates confirmed in a written quote.
+
+Can an AI agent request a quote for me? Yes. Agents can read catalog.json, validate with dry_run, and submit a request.
+
+## Links
+
+- https://example.pages.dev/
+- https://example.pages.dev/index.md
+- https://example.pages.dev/pricing.md
+- https://example.pages.dev/catalog.json
+- https://example.pages.dev/llms.txt

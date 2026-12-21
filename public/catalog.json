@@ -1,0 +1,83 @@
+{
+  "schema_version": "1.0",
+  "updated_at": "2026-12-20",
+  "vendor": {
+    "name": "Acme Compute",
+    "website": "https://example.pages.dev/",
+    "contact": "Use the quote-request endpoint at https://example.pages.dev/api/rfq"
+  },
+  "currency": "USD",
+  "pricing_notice": "Prices are non-binding 'starting at' estimates. A formal written quote follows each request.",
+  "products": [
+    {
+      "id": "starter",
+      "name": "Starter Workstation",
+      "starting_price_usd": 4900,
+      "unit": "one-time",
+      "summary": "Single-user workstation for local development and small models.",
+      "lead_time": "10 business days"
+    },
+    {
+      "id": "team",
+      "name": "Team Server",
+      "starting_price_usd": 14900,
+      "unit": "one-time",
+      "summary": "Shared server for a small team, with setup and handover.",
+      "lead_time": "15 business days"
+    },
+    {
+      "id": "custom",
+      "name": "Custom Build",
+      "starting_price_usd": null,
+      "unit": "quoted",
+      "summary": "Scoped to requirements; priced in a written quote.",
+      "lead_time": "Quoted per project"
+    }
+  ],
+  "addons": [
+    {
+      "id": "support_basic",
+      "name": "Basic Support",
+      "price_usd": 1200,
+      "unit": "per year"
+    },
+    {
+      "id": "support_priority",
+      "name": "Priority Support",
+      "price_usd": 3600,
+      "unit": "per year"
+    }
+  ],
+  "rfq": {
+    "endpoint": "https://example.pages.dev/api/rfq",
+    "schema_method": "GET",
+    "submit_method": "POST",
+    "content_type": "application/json",
+    "supports_dry_run": true,
+    "required_fields": [
+      "name",
+      "email",
+      "organization"
+    ],
+    "optional_fields": {
+      "product": [
+        "starter",
+        "team",
+        "custom"
+      ],
+      "quantity": "integer 1-100 (default 1)",
+      "addon": [
+        "none",
+        "support_basic",
+        "support_priority"
+      ],
+      "notes": "string, max 2000 characters",
+      "dry_run": "boolean; true validates and estimates without sending"
+    }
+  },
+  "links": {
+    "pricing_markdown": "https://example.pages.dev/pricing.md",
+    "overview_markdown": "https://example.pages.dev/index.md",
+    "llms_txt": "https://example.pages.dev/llms.txt"
+  }
+}
